@@ -23,7 +23,6 @@ build: | 빌드 관련 변경 (의존성 업데이트 등)
 revert: | 이전 커밋 되돌리기
 
 
-<h3><strong>커밋 메시지 예시</strong></h3>
 <pre><code>타입: [티켓 번호] 커밋 내용 요약
 </code></pre>
 <blockquote>
